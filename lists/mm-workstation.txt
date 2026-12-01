@@ -19,7 +19,7 @@ $xhr,third-party
 ##noembed
 ##frameset
 ##frame
-~mail.proton.me,~docs.proton.me,~drive.proton.me##iframe:not([src^="https://challenges.cloudflare.com/"]):not([src^="https://www.recaptcha.net/recaptcha/"]):not([src^="https://www.google.com/recaptcha/"]):not([src^="https://newassets.hcaptcha.com/captcha/"]):not([src^="chrome-extension://ghmbeldphafepmbegfdlkpapadhbakde/"])
+~chatgpt.com,~mail.proton.me,~docs.proton.me,~drive.proton.me##iframe:not([src^="https://challenges.cloudflare.com/"]):not([src^="https://www.recaptcha.net/recaptcha/"]):not([src^="https://www.google.com/recaptcha/"]):not([src^="https://newassets.hcaptcha.com/captcha/"]):not([src^="chrome-extension://ghmbeldphafepmbegfdlkpapadhbakde/"])
 ##fencedframe
 ##noframes
 ##object
@@ -58,3 +58,5 @@ mail.proton.me#@#object
 ! AI: ChatGPT
 @@||*.oaiusercontent.com^$xhr,domain=chatgpt.com
 @@||cdn.platform.openai.com/deployments/dil/v*/runner.html^$subdocument,domain=chatgpt.com
+@@||chatgpt.com/sites/published/$subdocument
+@@chatgpt.site^$subdocument,xhr,domain=chatgpt.com
