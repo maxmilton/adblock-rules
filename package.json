@@ -18,13 +18,13 @@
   },
   "devDependencies": {
     "@adguard/aglint": "3.0.3",
-    "@biomejs/biome": "2.6.3",
+    "@biomejs/biome": "2.6.9",
     "@maxmilton/oxlint-config": "0.0.24",
-    "@playwright/test": "1.64.1",
-    "@types/bun": "1.4.4",
-    "adblock-rs": "0.13.3",
-    "oxlint": "1.89.0",
-    "oxlint-tsgolint": "7.0.2005",
+    "@playwright/test": "1.65.1",
+    "@types/bun": "1.4.5",
+    "adblock-rs": "0.13.6",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2008",
     "typescript": "7.0.2"
   },
   "trustedDependencies": [
