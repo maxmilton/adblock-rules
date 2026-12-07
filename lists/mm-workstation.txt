@@ -56,7 +56,7 @@ mail.proton.me#@#object
 @@||claude.ai/api/$xhr,domain=fcoeoabgfenejglbffodgkkbkcdhcgfn
 @@||claude.ai/cic/$subdocument,domain=fcoeoabgfenejglbffodgkkbkcdhcgfn
 ! AI: ChatGPT
-@@||*.oaiusercontent.com^$xhr,domain=chatgpt.com
-@@||cdn.platform.openai.com/deployments/dil/v*/runner.html^$subdocument,domain=chatgpt.com
+@@||cdn.platform.openai.com^$subdocument,domain=chatgpt.com
 @@||chatgpt.com/sites/published/$subdocument
+@@oaiusercontent.com^$subdocument,xhr,domain=chatgpt.com
 @@chatgpt.site^$subdocument,xhr,domain=chatgpt.com
