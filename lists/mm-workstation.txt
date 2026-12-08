@@ -57,6 +57,7 @@ mail.proton.me#@#object
 @@||claude.ai/cic/$subdocument,domain=fcoeoabgfenejglbffodgkkbkcdhcgfn
 ! AI: ChatGPT
 @@||cdn.platform.openai.com^$subdocument,domain=chatgpt.com
+@@||cdn.openai.com/common/fonts/$font,domain=chatgpt.com
 @@||chatgpt.com/cdn/assets-dcz/assets/workers/$other
 @@||chatgpt.com/sites/published/$subdocument
 @@oaiusercontent.com^$subdocument,xhr,domain=chatgpt.com
