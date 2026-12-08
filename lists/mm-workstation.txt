@@ -19,7 +19,7 @@ $xhr,third-party
 ##noembed
 ##frameset
 ##frame
-~chatgpt.com,~mail.proton.me,~docs.proton.me,~drive.proton.me##iframe:not([src^="https://challenges.cloudflare.com/"]):not([src^="https://www.recaptcha.net/recaptcha/"]):not([src^="https://www.google.com/recaptcha/"]):not([src^="https://newassets.hcaptcha.com/captcha/"]):not([src^="chrome-extension://ghmbeldphafepmbegfdlkpapadhbakde/"])
+~chatgpt.com,~web-sandbox.oaiusercontent.com,~mail.proton.me,~docs.proton.me,~drive.proton.me##iframe:not([src^="https://challenges.cloudflare.com/"]):not([src^="https://www.recaptcha.net/recaptcha/"]):not([src^="https://www.google.com/recaptcha/"]):not([src^="https://newassets.hcaptcha.com/captcha/"]):not([src^="chrome-extension://ghmbeldphafepmbegfdlkpapadhbakde/"])
 ##fencedframe
 ##noframes
 ##object
