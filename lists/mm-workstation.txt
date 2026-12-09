@@ -59,6 +59,9 @@ mail.proton.me#@#object
 @@||cdn.platform.openai.com^$subdocument,domain=chatgpt.com
 @@||cdn.openai.com/common/fonts/$font,domain=chatgpt.com
 @@||chatgpt.com/cdn/assets-dcz/assets/workers/$other
+@@||chatgpt.com/_orbit-renderer/assets/orbit-character-*/*/frame.html$subdocument
+@@||chatgpt.com/_orbit-renderer/assets/orbit-character-*/runtime/orbit-characters.*
+chatgpt.com#@#video
 @@||chatgpt.com/sites/published/$subdocument
 @@oaiusercontent.com^$subdocument,xhr,domain=chatgpt.com
-@@chatgpt.site^$subdocument,xhr,domain=chatgpt.com
+@@chatgpt.site^$subdocument,xhr,font,domain=chatgpt.com
