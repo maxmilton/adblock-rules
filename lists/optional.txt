@@ -6,6 +6,14 @@
 ||io.bugbox.app/v0/*.js$script,redirect=noop.js
 ||io.bugbox.app/v0/$xhr,redirect=nooptext
 
+! ChatGPT browser extension
+@@||chatgpt.com^$xhr,subdocument,domain=hehggadaopoacecdllhhajmbjkdcmajg
+@@||api.openai.com/v1/$xhr,domain=hehggadaopoacecdllhhajmbjkdcmajg
+@@||chatgpt.com/*/workers/*.js$other,domain=chatgpt.com
+@@||chatgpt.com/api/$xhr,domain=chatgpt.com
+@@||chatgpt.com/backend-api/$xhr,domain=chatgpt.com
+@@||chatgpt.com/ces/v1/$xhr,domain=chatgpt.com
+
 ! TODO: Refine this and then move to `mm-development.txt`.
 ! github.dev (web editor)
 @@||github.dev^$other
