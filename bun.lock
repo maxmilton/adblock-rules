@@ -10,7 +10,7 @@
         "@maxmilton/oxlint-config": "0.0.24",
         "@playwright/test": "1.65.1",
         "@types/bun": "1.4.5",
-        "adblock-rs": "0.13.6",
+        "adblock-rs": "0.14.0",
         "oxlint": "1.95.0",
         "oxlint-tsgolint": "7.0.2008",
         "typescript": "7.0.2",
@@ -163,7 +163,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "adblock-rs": ["adblock-rs@0.13.6", "", { "dependencies": { "cargo-cp-artifact": "^0.1" }, "hasInstallScript": true }, "sha512-wDZ7uUVzEelVdfQZRMzm3cqacbCscb5pkXPh8brXnlS/jj9tQyXlecvhwfDsjjK4N1vJ72BA6kWDZ0XFYsrDCw=="],
+    "adblock-rs": ["adblock-rs@0.14.0", "", { "dependencies": { "cargo-cp-artifact": "^0.1" }, "hasInstallScript": true }, "sha512-IKiShAu1yS36bTOG0IgLKCQ1M5mwwuQpHHDl8qzVjN/Ee8XKvtSypNTTJL1S0FD8nGiJvxTSEnB8nctwCWFhPQ=="],
 
     "ansi-escapes": ["ansi-escapes@4.3.2", "", { "dependencies": { "type-fest": "^0.21.3" } }, "sha512-gKXj5ALrKWQLsYG9jlTRmR/xKluxHV+Z9QEwNIgCfM1/uwPMCuzVVnh5mwTd+OuBZcwSIMbqssNWRm1lE51QaQ=="],
 
