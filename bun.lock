@@ -7,7 +7,7 @@
       "devDependencies": {
         "@adguard/aglint": "3.0.3",
         "@biomejs/biome": "2.6.9",
-        "@maxmilton/oxlint-config": "0.0.24",
+        "@maxmilton/oxlint-config": "0.0.26",
         "@playwright/test": "1.65.1",
         "@types/bun": "1.4.5",
         "adblock-rs": "0.13.6",
@@ -61,7 +61,7 @@
 
     "@inquirer/type": ["@inquirer/type@1.5.5", "", { "dependencies": { "mute-stream": "^1.0.0" } }, "sha512-MzICLu4yS7V8AA61sANROZ9vT1H3ooca5dSmI1FjZkzq7o/koMsRfQSzRtFo+F3Ao4Sf1C0bpLKejpKB/+j6MA=="],
 
-    "@maxmilton/oxlint-config": ["@maxmilton/oxlint-config@0.0.24", "", { "peerDependencies": { "oxlint": "^1.88.0" }, "optionalPeers": ["oxlint"] }, "sha512-qu6urzOpAuTGW5pwwnYte9an3JIJT4cBLn5seR0Xj7/fy9X1F5le0QgOnMTF8FHV5Xz+8DiHgciDYqBsSmW7xw=="],
+    "@maxmilton/oxlint-config": ["@maxmilton/oxlint-config@0.0.26", "", { "peerDependencies": { "oxlint": "^1.97.0" }, "optionalPeers": ["oxlint"] }, "sha512-7ITwLNEXCeCa+nThrZB+L20++fRnovRGlsEYuxaWxV7Rinqnf/TGq/NktddCdbubxqsBGA3LAwkER58zOXNyoA=="],
 
     "@oxlint-tsgolint/darwin-arm64": ["@oxlint-tsgolint/darwin-arm64@7.0.2008", "", { "os": "darwin", "cpu": "arm64" }, "sha512-RXcQ439KXqspwHtw39825cyFmvrkOa1AA2CnqFNNG0pVJB0FdhpfQZsDLjRc/3Mt/uEG0MWOG50Hl09J2Ra9UA=="],
 
