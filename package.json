@@ -21,7 +21,7 @@
     "@biomejs/biome": "2.6.9",
     "@maxmilton/oxlint-config": "0.0.24",
     "@playwright/test": "1.65.1",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "adblock-rs": "0.13.6",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2008",
